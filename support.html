@@ -30,10 +30,16 @@
 <p>Devices only share this information in certain ways, and some keep it private. Many phones and computers also use a private (random) Wi‑Fi address, so no manufacturer can be identified. You can rename any device yourself, and the name is saved.</p>
 
 <h3>How do I check my devices when I'm away from home?</h3>
-<p>Keep Ping app open on a Mac at home and turn on the Web Dashboard (the globe button). Remote access works through Tailscale, a free service that securely connects your own devices. In the Mac app, choose Help › Remote Access Guide for step-by-step setup.</p>
+<p>Install Ping app on a Mac that stays on the network you want to watch, and keep it open. On the Mac, click the globe button and turn on the Web Dashboard. Install Tailscale (a free, separate service) on the Mac and on your iPhone or iPad, signed in to the same account. Then on your iPhone or iPad, tap <strong>Add a Mac…</strong> under Remote Networks (or the globe button) and scan the QR code shown in the Mac's Web Dashboard window. You can also scan that QR code with the Camera app to open the dashboard in Safari. On the Mac, Help › Remote Access Guide has step-by-step instructions.</p>
 
-<h3>The remote dashboard says it can't reach Ping app.</h3>
-<p>Check that the Mac is awake, Ping app is open with the Web Dashboard turned on, and Tailscale is connected on both the Mac and your iPhone.</p>
+<h3>Can I watch more than one network?</h3>
+<p>Yes. Install Ping app on a Mac on each network, turn on each Mac's Web Dashboard, and add each one on your iPhone or iPad with <strong>Add a Mac…</strong>. Every Mac appears under Remote Networks with its own All Devices list and groups (such as Sonos). Touch and hold a Mac's name to rename or remove it.</p>
+
+<h3>The iPhone says it can't reach my Mac.</h3>
+<p>Check that the Mac is awake, Ping app is open with the Web Dashboard turned on, and Tailscale is connected on both the Mac and your iPhone or iPad. If the Mac's link was reset, scan its current QR code again. To keep the Mac reachable, turn on “Prevent automatic sleeping” in System Settings › Energy and set Tailscale to open at login.</p>
+
+<h3>How often does Live Ping run?</h3>
+<p>Every 2 seconds by default. Choose any rate from every second to every 10 seconds with <strong>Ping Every</strong> in the Live Ping menu, in a device's details, or for a Mac under Remote Networks.</p>
 
 <h3>How do smart groups work?</h3>
 <p>A smart group adds matching devices automatically, such as every speaker on your network or every device whose name contains a word you choose. When speakers are found, Ping app creates a speaker group for you and shows whether each one uses Ethernet, Wi‑Fi or a wireless speaker network.</p>
